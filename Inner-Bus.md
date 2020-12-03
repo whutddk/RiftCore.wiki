@@ -12,7 +12,13 @@ There are 4 master ports and more than 4 slave ports on the inner cross Bar.
 ------------------------------------
 * Inner Memory Map
 * 0x0000_0000 ~ 0x1FFF_FFFF: Inner Memory
-  - 
+  - 0x0000_0000 ~ 0x0000_FFFF (64kB): ROM.
+  - 0x0001_0000 ~ 0x0001_FFFF (64kB): ITCM
+  - 0x0002_0000 ~ 0x0002_FFFF (64kB): DTCM
+  - 0x0100_0000 ~ 0x01FF_FFFF (16MB): DM
+  - 0x0200_0000 ~ 0x02FF_FFFF (16MB): CLINT
+  - 0x0130_0000 ~ 0x03FF_FFFF (16MB): PLINT
+  - 0x1000_0000 ~ 0x1FFF_FFFF (256MB): Flash Xip (Read Only)
 * 0x2000_0000 ~ 0x3FFF_FFFF: Peripherals Bus
 * 0x4000_0000 ~ 0x7FFF_FFFF: System Bus
 * 0x8000_0000 ~ 0xFFFF_FFFF: Memory Bus
