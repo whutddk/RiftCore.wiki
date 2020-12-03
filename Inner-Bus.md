@@ -2,6 +2,26 @@
 
 There are 4 master ports and more than 4 slave ports on the inner cross Bar.
 
+| Slave\Master | Front Port | DM | IFU | LSU |
+| ------------ | ---------- | -- | --- | --- |
+| ROM          | 
+| ITCM         |
+| DTCM         |
+| DM_slave     |
+| CLINT        |
+| PLIC         |
+|Peripherals Bus|
+|System Bus    |
+| Memory Bus   |
+
+
+
+
+
+
+
+
+
 * IFU, DM, and Front-Port can produce read-only-access on I-Cache.
 * LSU, DM, and Front-Port can produce read-and-write-access on D-Cache.
 * ALL master can produce read-and-write-access on System-bus Port.
@@ -17,7 +37,7 @@ There are 4 master ports and more than 4 slave ports on the inner cross Bar.
   - 0x0002_0000 ~ 0x0002_FFFF (64kB): DTCM
   - 0x0100_0000 ~ 0x01FF_FFFF (16MB): DM
   - 0x0200_0000 ~ 0x02FF_FFFF (16MB): CLINT
-  - 0x0130_0000 ~ 0x03FF_FFFF (16MB): PLINT
+  - 0x0130_0000 ~ 0x03FF_FFFF (16MB): PLIC
 * 0x2000_0000 ~ 0x3FFF_FFFF: Peripherals Bus
 * 0x4000_0000 ~ 0x7FFF_FFFF: System Bus
 * 0x8000_0000 ~ 0xFFFF_FFFF: Memory Bus
