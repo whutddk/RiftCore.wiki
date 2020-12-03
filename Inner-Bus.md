@@ -4,10 +4,10 @@ There are 4 master ports and more than 4 slave ports on the inner cross Bar.
 
 | Slave\Master | Front Port | DM | IFU | LSU |
 | ------------ | ---------- | -- | --- | --- |
-| ROM          |  o         | o  | o   | X   |
-| DM_slave     |  o         | o  | o   | X   |
-| CLINT        |  o         | o  | X   | o   |
-| PLIC         |  o         | o  | X   | o   |
+| ROM          |  o         | o  | o   | o   |
+| DM_slave     |  o         | o  | o   | o   |
+| CLINT        |  o         | o  | o   | o   |
+| PLIC         |  o         | o  | o   | o   |
 |Peripherals Bus| o         | o  | o   | o   |
 |System Bus    |  o         | o  | o   | o   |
 | Memory Bus   |  MUX       | MUX| MUX | MUX |
