@@ -11,7 +11,7 @@ There are 4 master ports and more than 4 slave ports on the inner cross Bar.
 |Peripherals Bus| o         | o  | o   | o   |
 |System Bus    |  o         | o  | o   | o   |
 | Memory Bus   |  MUX       | MUX| MUX | MUX |
-| Icache       |  MUX       | MUX| MUX | X   |
+| Icache       |  X         | X  | MUX | X   |
 | Dcache       |  MUX       | MUX| X   | MUX |
 
 
