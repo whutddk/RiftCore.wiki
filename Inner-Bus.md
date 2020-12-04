@@ -22,15 +22,11 @@
 
 There are 4 master ports and more than 4 slave ports on the inner cross Bar.
 
-| Slave\Master | Front Port | DM | IFU | LSU |
-| ------------ | ---------- | -- | --- | --- |
-| ROM          |  o         | o  | o   | o   |
-| DM_slave     |  o         | o  | o   | o   |
-| CLINT        |  o         | o  | o   | o   |
-| PLIC         |  o         | o  | o   | o   |
-|System Bus    |  MUX       | MUX| MUX | MUX |
-| Icache       |  X         | X  | MUX | X   |
-| Dcache       |  MUX       | MUX| X   | MUX |
+| Slave\Master  | IFU | LSU |
+| ------------ | --- | --- |
+|System Bus    |  MUX | MUX |
+| Icache       |  MUX | X   |
+| Dcache       |  X   | MUX |
 
 * among the bus, almost the whole map can be accessed, even IFU can only read. When one master tries to access memory, the inner-bus will decide whether and which the cache will be used, depending on who the master is and whether the cache is enabled. And it's invisible to the master.
 
