@@ -14,4 +14,4 @@
 
 ### [out of order implementation](https://github.com/whutddk/RiftCore/wiki/out-of-order-implementation)
 
-### [inner bus](https://github.com/whutddk/RiftCore/wiki/Inner-Bus)
+### [inner bus](https://github.com/whutddk/RiftCore/wiki/Inner-Bus-and-System-Bus)
