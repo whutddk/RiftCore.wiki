@@ -2,7 +2,7 @@
 Welcome to the RiftCore wiki!
 
 
-Currently, RiftCore is an 8-stage, multi-issue, out of order 64-bits RISC-V Core, which partially supports RV64I.  
+Currently, RiftCore is an 8-stage, multi-issue, out of order 64-bits RISC-V Core, which partially supports RV64IMC.  
 
 
 
