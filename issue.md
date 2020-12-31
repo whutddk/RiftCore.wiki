@@ -10,8 +10,7 @@ There are 3 kinds of issue implementation, directly in-order, directly out-of-or
 
 #### directly out-of-order
 
-These kinds of issues will check all the valid buffer. If the `RAW` data hazard is resolved, the op will be readout and send to the execution unit.
-* The branch result of `jalr` may get directly from ras, otherwise, the pc Generate stage will be stalled and there will be no following instruction until `jalr` being executed. But the rd result may cause **RAW** data hazard to the following instruction, I still want it to be executed out-of-order.
+These kinds of issues will check all the valid buffer. If the `RAW` data hazard is resolved, the execution information will be sent to the execution unit.
 
 #### in-order-outside-out-of-order-inside
 
