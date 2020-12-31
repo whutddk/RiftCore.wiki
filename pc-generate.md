@@ -6,9 +6,9 @@ In this stage, the next pc is generated, and the next instruction will be read o
 ### branch prediction
 According to the last instruction readout, the next pc should be predicted.
 
-* When the last instruction is `rv64i_jal`, the next pc can be directly calculated out by adding pc to imm.
-* When the last instruction is `rv64i_jalr`, the next pc may pop from ras, otherwise, pc generate should be stalled and wait until `rv64i_jalr` execution complete.
-* When the last instruction is `rv64i_bxx`, a static prediction was used in this version. if the destination address offset is bigger than or equal to zero, the next pc will be predicted to "jump".
+* When the last instruction is `rv64i_jal` or `rv64c_j`, the next pc can be directly calculated out by adding pc to imm.
+* When the last instruction is `rv64i_jalr`, `rv64c_jr`, or `rv64c_jalr`, the next pc may pop from ras, otherwise, pc generate should be stalled and wait until `jalr` execution complete.
+* When the last instruction is `rv64i_bxx` `rv64c_beqz`, or `rv64c_bnez`, a static prediction was used in this version. if the destination address offset is bigger than or equal to zero, the next pc will be predicted to "jump".
 In this version,  
 * When the last instruction is normal instruction, the next pc is the last pc "+2" or "+4".
 
