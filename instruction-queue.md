@@ -1,5 +1,10 @@
 ## instruction queue
 
+There is a 128-bit buff (fifo) in `IQ` stage, which stores instructions load from `IF`. The pc load in `IQ` will usually 64-bit align expect when a flush happens,
+
+### pre decode
+The oldest instruction will be pre-decoded firstly to knows if it's rvc, function return, function call, branch, fence_i.
+
 ### branch prediction
 According to the last instruction readout, the next pc should be predicted.
 
