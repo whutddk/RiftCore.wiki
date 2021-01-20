@@ -2,16 +2,18 @@
 Welcome to the RiftCore wiki!
 
 
-Currently, RiftCore is an 8-stage, multi-issue, out of order 64-bits RISC-V Core, which partially supports RV64IMC.  
+RiftCore is a 9-stage, multi-issue, out of order 64-bits RISC-V Core, which partially supports RV64IMC.  
 
 
 
 ---------------------------------
 ### Pineline
 
-* pc Generate (and readout instr)
-* instr fetch
-* decode
+* PC Generate
+* instruction fetch
+* instruction queue
+* instruction decode
+
 * dispatch (and rename)
 * issue ( and read op)
 * execute
