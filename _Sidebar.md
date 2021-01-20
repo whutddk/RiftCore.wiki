@@ -3,7 +3,8 @@
 
 ### [pc generate](https://github.com/whutddk/RiftCore/wiki/pc-generate)
 ### [instruction fetch](https://github.com/whutddk/RiftCore/wiki/instruction-fetch)
-### [decoder](https://github.com/whutddk/RiftCore/wiki/decoder)
+### [instruction queue](https://github.com/whutddk/RiftCore/wiki/instruction-queue)
+### [instruction decoder](https://github.com/whutddk/RiftCore/wiki/instruction-decoder)
 ### [dispatch](https://github.com/whutddk/RiftCore/wiki/dispatch)
 ### [issue](https://github.com/whutddk/RiftCore/wiki/issue)
 ### [execute](https://github.com/whutddk/RiftCore/wiki/execute)
