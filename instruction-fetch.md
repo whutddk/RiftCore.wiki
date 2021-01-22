@@ -1,5 +1,5 @@
 ## instruction fetch
 
-In this version, this stage is left blank and has no additional function.
+In this version, this stage will align the address to 64bits and generate an AXI transmission，But the address will transfer to the next stage with no modify.
 
-In the following version, instruction realigns for compress instruction *RV64C*, more branch prediction units will be implemented here.
+In the following version, and `icache` will be implemented here.
