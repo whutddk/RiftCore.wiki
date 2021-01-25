@@ -9,7 +9,7 @@
 ### Port
 
 |Name|Direction|Width|Description|
-|------|-------|------|
+|------|-------|------|------|
 |dnxt| Input | DW | input of Flip-Flop|
 |qout| Output| DW | output of Flip-Flop|
 |CLK | Input | 1 | Clock drives the Flip-Flop|
