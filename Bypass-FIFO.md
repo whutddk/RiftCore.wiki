@@ -26,3 +26,4 @@
 
 Bypass FIFO is used to temporally store data between combination logic. The data will be stored in the `buff/FIFO` when the data comes but the next stage is not ready.
 
+![bpFIFO](https://github.com/whutddk/RiftCore/blob/develop/doc/bpFIFO.png)
