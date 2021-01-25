@@ -22,3 +22,5 @@ Return Address Stack is a module that saves the return address. According to <Th
 
 In Rift, ras is implemented with a [ring stack](https://github.com/whutddk/RiftCore/wiki/Ring-Stack). It will be never full but will be empty. The bottom pointer of the stack will increase with the top pointer when the stack is full but a new push comes. So the bottom data will be abandon. In this way, pc generate will not be stalled when RAS is full, when RAS is empty, although there is a function return comes, the pc generation will wait as if it's not a function return.
 ![Ring Stack](https://github.com/whutddk/RiftCore/blob/develop/doc/ring%20stack.png)
+To ensure unrelated executed `jalr` will never break out a `jalr` stall, all ras result pop out from RAS will process an empty push into a FIFO, the FIFO will pop when a `jalr` handshake comes. only when a `jalr` handshake comes with FIFO empty, the `jalr` stall will be resolved. 
+
