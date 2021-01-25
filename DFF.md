@@ -1,6 +1,6 @@
 # D Filp-Flop
 
-### parameter
+### Parameter
 |Name|Description|
 |---|----|
 |DW | data width |
