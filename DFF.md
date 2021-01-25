@@ -20,4 +20,4 @@
 
 D Flip-Flop is the basic element of timing logic, which is mainly used to instantiate the registers.
 
-
+![DFF](https://github.com/whutddk/RiftCore/blob/develop/doc/DFF.png)
