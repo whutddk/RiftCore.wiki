@@ -12,7 +12,7 @@
 |------|-------|------|------|
 |data_w| Input | DW | Input write data of SRAM|
 |addr_w| Input | AW | Input write-address of SRAM|
-|data_wstrb| Input | (DW+7)/8-1:0 | Byte mask of Writeing|
+|data_wstrb| Input | (DW+7)/8 | Byte mask of Writeing|
 |en_w| Input | 1 | write enable|
 |data_r| Output | DW | Output read-data from SRAM |
 |addr_r| Input | AW | Input read-address |
