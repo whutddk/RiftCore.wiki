@@ -18,6 +18,6 @@
 
 --------------------------------
 
-D Flip-Flop is the basic element of timing logic, which is mainly used to instantiated the registers.
+D Flip-Flop is the basic element of timing logic, which is mainly used to instantiate the registers.
 
 
