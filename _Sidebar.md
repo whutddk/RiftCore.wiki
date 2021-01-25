@@ -5,6 +5,7 @@
 ### [instruction fetch](https://github.com/whutddk/RiftCore/wiki/instruction-fetch)
 ### [instruction queue](https://github.com/whutddk/RiftCore/wiki/instruction-queue)
 ### [instruction decode](https://github.com/whutddk/RiftCore/wiki/instruction-decode)
+### [instruction FIFO](https://github.com/whutddk/RiftCore/wiki/instruction-FIFO)
 ### [dispatch](https://github.com/whutddk/RiftCore/wiki/dispatch)
 ### [issue](https://github.com/whutddk/RiftCore/wiki/issue)
 ### [execute](https://github.com/whutddk/RiftCore/wiki/execute)
