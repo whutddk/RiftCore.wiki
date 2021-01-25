@@ -24,10 +24,10 @@
 ----------------------
 ## Basic Element
 
-### [DFF](https://github.com/whutddk/RiftCore/wiki/DFF)
-### [DFFen](https://github.com/whutddk/RiftCore/wiki/DFFen)
-### [RSFF](https://github.com/whutddk/RiftCore/wiki/RSFF)
-### [FIFO](https://github.com/whutddk/RiftCore/wiki/FIFO)
+### [D Flip-Flop](https://github.com/whutddk/RiftCore/wiki/DFF)
+### [D Flip-Flop with enable](https://github.com/whutddk/RiftCore/wiki/DFFen)
+### [RS Flip-Flop](https://github.com/whutddk/RiftCore/wiki/RSFF)
+### [Sync FIFO](https://github.com/whutddk/RiftCore/wiki/Sync-FIFO)
 ### [Bypass FIFO](https://github.com/whutddk/RiftCore/wiki/Bypass-FIFO)
 ### [Ring Stack](https://github.com/whutddk/RiftCore/wiki/Ring-Stack)
 ### [SRAM](https://github.com/whutddk/RiftCore/wiki/SRAM)
