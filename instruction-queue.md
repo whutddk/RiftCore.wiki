@@ -17,6 +17,9 @@ According to the last instruction,
 #### BHT
 This kind of prediction may cause a misprediction, the predicted result (jump or not jump) and opposite address (`jump pc` or `next pc`) will be pushed into the Branch History FIFO. The branch instruction will be executed in order, and when the result is valid, the branch history FIFO will pop out the history, and check if the prediction is correct. If there is a misprediction occurs, the `front-end` should be flushed first, the `back-end` will be flushed after the branch instruction committed.
 
+![Ring Stack](https://github.com/whutddk/RiftCore/blob/develop/doc/branch_predict.png)
+
+
 #### RAS
 Return Address Stack is a module that saves the return address. According to <The RISC-V Instruction Set Manual Volume I: Unprivileged ISA>, if the integer register `x1` and/or `x5` is used in `jal` or `jalr`, it should be a function call or function return. In this way, when there is a function call, the return address can be pushed into the stack, and pop out directly when function return, and it's unnecessary to wait the result until the execution of `jalr` finish.
 
