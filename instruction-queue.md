@@ -17,7 +17,7 @@ According to the last instruction,
 #### BHT
 This kind of prediction may cause a misprediction, the predicted result (jump or not jump) and opposite address (`jump pc` or `next pc`) will be pushed into the Branch History FIFO. The branch instruction will be executed in order, and when the result is valid, the branch history FIFO will pop out the history, and check if the prediction is correct. If there is a misprediction occurs, the `front-end` should be flushed first, the `back-end` will be flushed after the branch instruction committed.
 
-![Ring Stack](https://github.com/whutddk/RiftCore/blob/develop/doc/branch_predict.png)
+![BHT](https://github.com/whutddk/RiftCore/blob/develop/doc/branch_predict.png)
 
 
 #### RAS
