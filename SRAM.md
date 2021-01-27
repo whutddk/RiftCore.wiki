@@ -17,7 +17,7 @@
 |data_r| Output | DW | Output read-data from SRAM |
 |addr_r| Input | AW | Input read-address |
 |en_r | Input | 1| read enable | 
-|CLK | Input | 1 | Clock drives the Flip-Flop|
+|CLK | Input | 1 | Clock drives the SRAM|
 
 
 
