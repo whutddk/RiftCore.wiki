@@ -1,4 +1,4 @@
-# Reset and Set Filp-Flop
+# Reset and Set Flip-Flop
 
 ### Parameter
 |Name|Description|
@@ -22,5 +22,5 @@
 RS Flip-Flop is the basic element of timing logic, which is mainly used to instantiate the registers. set_in and ret_in are not allowed to be `HIGH` at the same times or unexpected things may happen.
 
 
-![RSFF](https://github.com/whutddk/RiftCore/blob/develop/doc/RSFF.png)
+![RSFF](https://github.com/whutddk/RiftCore/raw/develop/doc/RSFF.png)
 
