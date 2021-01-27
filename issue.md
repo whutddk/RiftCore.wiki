@@ -9,7 +9,7 @@ There are 3 kinds of issue implementation, directly in-order, directly out-of-or
   - csr execution can not be canceled even if it has not been committed. As a result, csr should not be executed out-of-order.
 
 #### directly out-of-order
-
+`alu`, `mul` are implemented in out-of-order style issue.
 These kinds of issues will check all the valid buffer. If the `RAW` data hazard is resolved, the execution information will be sent to the execution unit.
 
 #### in-order-outside-out-of-order-inside
