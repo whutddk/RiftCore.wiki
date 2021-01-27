@@ -15,9 +15,9 @@
 |stack_empty| Output | 1| Indicate that the stack is `Empty`|
 |data_pop| Output | DW | The data on the top of the stack | 
 |data_push| Input | DW | The data push into the stack|
-|flush| Input | 1 |Synchronous reset of Flip-Flop. Active High|
-|CLK | Input | 1 | Clock drives the Flip-Flop|
-|RSTn| Input | 1 | Asynchronous reset of Flip-Flop. Active Low|
+|flush| Input | 1 |Synchronous reset of Ring Stack. Active High|
+|CLK | Input | 1 | Clock drives the Ring Stack|
+|RSTn| Input | 1 | Asynchronous reset of Ring Stack. Active Low|
 
 
 --------------------------------
