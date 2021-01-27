@@ -1,4 +1,4 @@
-# D Filp-Flop with Enable
+# D Flip-Flop with Enable
 
 ### Parameter
 |Name|Description|
@@ -21,4 +21,4 @@
 
 To allow blocking update, D Flip-Flop with Enable add an enable port, based on D-FF.
 
-![DFFen](https://github.com/whutddk/RiftCore/blob/develop/doc/DFFen.png)
+![DFFen](https://github.com/whutddk/RiftCore/raw/develop/doc/DFFen.png)
