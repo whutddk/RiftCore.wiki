@@ -25,5 +25,5 @@
 Ring Stack is the basic element of timing logic. The data will be first in last out through the stack. However, the ring stack will never be full. When the pointer of the bottom will add 1 when a full push comes. In this way, the oldest data will be abandon. 
 
 
-![Ring Stack](https://github.com/whutddk/RiftCore/blob/develop/doc/ring%20stack.png)
+![Ring Stack](https://github.com/whutddk/RiftCore/raw/develop/doc/ring_stack.png)
 
