@@ -5,7 +5,7 @@ There are 3 kinds of issue implementation, directly in-order, directly out-of-or
 #### directly in-order
 
 * The `bru` and `csr` are not quite necessary to execute out-of-order. 
-  - Bru will not generate an rd result. So it will not cause a **RAW** data hazard to the following instruction. If it is executed out-of-order, a much complex module should be implemented to reorder the pipeline flush. It's a low-profit design.
+  - Bru will not generate an `rd` result. So it will not cause a **RAW** data hazard to the following instruction. When the branch prediction is correct, the result is produced in branch-predict-unit. If it is executed out-of-order, a much complex module should be implemented to reorder the pipeline flush. It's a low-profit design.
   - csr execution can not be canceled even if it has not been committed. As a result, csr should not be executed out-of-order.
 
 #### directly out-of-order
