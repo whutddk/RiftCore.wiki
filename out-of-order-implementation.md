@@ -1,8 +1,6 @@
 ## out of order implementation
 
 There is an out-of-order black box consisted of issue-stage, execute-stage, and writeback-stage. All instructions inputted will be processed out of order，if observed outside.
-In the out-of-order black box, adder, shifter, logCmp, jal elements are executed out-of-order, while bru are executed in order, because bru may cause a pipeline flush and cancel the following instruction. lsu and csr are executed in-order currently but may be executed out-of-order in the future.
-
 
 ### rename
 Each integer register has 4 rename depth in the current version. 128 register files are created to store the data. 32 rename-active-pointers will indicate the indexes of the active registers observing before the out-of-order black box. They are the real rs1 and rs2 will be dispatch. A new and free rd index will be malloced, and the rename-active-pointer will be updated. In this way, all **WAW** and **WAR** data hazards are resolved. The dispatch stage will be stalled if no free rd index available and a rename-log will indicate that.
