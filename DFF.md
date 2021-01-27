@@ -1,4 +1,4 @@
-# D Filp-Flop
+# D Flip-Flop
 
 ### Parameter
 |Name|Description|
