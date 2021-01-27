@@ -17,6 +17,7 @@
 |fifo_empty| Output | 1 | The signal shows the FIFO is `Empty`|
 |fifo_full| Output | 1 |The signal shows the FIFO is `Full`|
 |read_addr|Output | AW+1| Extend signal which is used for `Half/Quarter` `Full/Empty` detection |
+|write_addr|Output | AW+1| Extend signal which is used for `Half/Quarter` `Full/Empty` detection |
 |flush| Input| 1 | synchronous reset of the FIFO, Active High  |
 |CLK| Input | 1 | Input clock for timing element|
 |RSTn| Input | 1 | Asynchronous reset of the FIFO. Active Low|
