@@ -14,7 +14,13 @@ These kinds of issues will check all the valid buffer. If the `RAW` data hazard 
 
 #### in-order-outside-out-of-order-inside
 
-* The lsu may implementation in this way in the following version, to improve the performance.
+* The `lsu` may implementation in this way in the following version, to improve the performance.
+* Memory access is the bottleneck of process performance.
+  - For memory writing, it can not be revoked. it can only be executed after the previous instructions are committed. As a result, it's issued in order.
+  - For memory reading, `RAR` is not a data Hazard. It's issued out of order.
+  - For the sequence between memory writing and reading, `RAW`may happen. It necessary to check whether there is the same address will be written before a reading transmission.
+  - For `fence`, part of instructions must be executed in order.
+
 
 
 ---------------------------------------------
