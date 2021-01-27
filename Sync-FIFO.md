@@ -28,4 +28,4 @@
 
 Synchronize FIFO is the basic element of timing logic.
 
-![FIFO](https://github.com/whutddk/RiftCore/blob/develop/doc/FIFO.png)
+![FIFO](https://github.com/whutddk/RiftCore/raw/develop/doc/FIFO.png)
