@@ -1,5 +1,7 @@
 # FPGA Implementation
 
+![FPGA Implementation](https://github.com/whutddk/RiftCore/raw/develop/doc/FPGA_implementation.png)
+
 ## Program Compile
 
 The Program begins at `_prog_start` in `startup.S`, and call `main` at the end of `startup`. Make sure register `sp` has been set up, or the C function call cannot return.
